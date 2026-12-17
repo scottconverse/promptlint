@@ -2,7 +2,7 @@
 
 > **promptlint is now distributed as part of [prompttools](https://github.com/scottconverse/prompttools).** This standalone package remains for users who only want the linter.
 
-The ESLint for prompts. 35 rules catch ambiguity, security risks, bloat, and structural issues before your prompts reach production.
+The ESLint for prompts. 41 rules catch ambiguity, security risks, bloat, and structural issues before your prompts reach production.
 
 ```bash
 pip install promptlint-ai
@@ -12,7 +12,7 @@ promptlint check ./prompts/
 ## Why promptlint?
 
 Your prompts are code. They deserve the same quality gates:
-- **35 built-in rules** across 9 categories (token budget, security, hallucination risk, variables, formatting, pipeline integrity, gates, smells, system prompt)
+- **41 built-in rules** across 10 categories (token budget, security, hallucination risk, variables, formatting, pipeline integrity, gates, smells, system prompt, tokenizer warnings)
 - **Auto-fix** for formatting issues (`--fix`)
 - **CI-ready** exit codes and output formats (text, JSON, GitHub Actions annotations)
 - **Zero config** — works out of the box, customize with `.promptlint.yaml`
@@ -52,6 +52,7 @@ Use `promptlint rules --format json` to list every built-in rule and confirm the
 | Security | PL060-063 | PII, API keys (OpenAI, Anthropic, Groq, GitLab), injection |
 | Smells | PL070-074 | Buried instructions, competing instructions, wall of text |
 | Gates | PL080-084 | Missing enforcement, no fallback, no output schema, incomplete workflow contracts |
+| Tokenizer | PL090 | Warns when the model profile uses an approximate tokenizer |
 
 `PL084` (`workflow-contract-missing`) flags workflow-style prompts that still contain placeholders or omit key worker contract details like task scope, validation steps, or reporting expectations.
 

@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>promptlint — Static analysis for LLM prompts</title>
-    <meta name="description" content="Static analysis tool for LLM prompts. Catches token bloat, security vulnerabilities, hallucination risk, structural issues, and prompt smells. 34 built-in rules across 9 categories.">
+    <meta name="description" content="Static analysis tool for LLM prompts. Catches token bloat, security vulnerabilities, hallucination risk, structural issues, and prompt smells. 41 built-in rules across 10 categories.">
     <meta property="og:title" content="promptlint">
-    <meta property="og:description" content="Static analysis for LLM prompts — treats prompts as code. 34 built-in rules, pipeline analysis, model profiles, auto-fix, and CI integration.">
+    <meta property="og:description" content="Static analysis for LLM prompts — treats prompts as code. 41 built-in rules, pipeline analysis, model profiles, auto-fix, and CI integration.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://scottconverse.github.io/promptlint/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -391,8 +391,8 @@
         <div class="hero-name">promptlint</div>
         <p class="hero-tagline">Static analysis for LLM prompts &mdash; treats prompts as code</p>
         <div class="hero-version">MIT License &middot; Python 3.10+</div>
-        <div class="hero-install" onclick="navigator.clipboard.writeText('pip install promptlint')" title="Click to copy">
-            <span class="prompt">$</span> <span class="cmd">pip install</span> <span class="pkg">promptlint</span>
+        <div class="hero-install" onclick="navigator.clipboard.writeText('pip install promptlint-ai')" title="Click to copy">
+            <span class="prompt">$</span> <span class="cmd">pip install</span> <span class="pkg">promptlint-ai</span>
             <span class="copy-hint">click to copy</span>
         </div>
         <div class="hero-cta">
@@ -404,7 +404,7 @@
 
 <div class="stats">
     <div class="stat">
-        <div class="stat-number">34</div>
+        <div class="stat-number">41</div>
         <div class="stat-label">Built-in Rules</div>
     </div>
     <div class="stat">
@@ -447,7 +447,7 @@
 <!-- Rules -->
 <section class="section">
     <div class="wide-container">
-        <h2>33 Rules Across 9 Categories</h2>
+        <h2>41 Rules Across 10 Categories</h2>
         <p class="section-intro">Every rule has an ID, a default severity, and a clear description of what it catches.</p>
         <div class="rule-table-wrap">
             <table class="rule-table">
@@ -501,7 +501,7 @@
                     </tr>
                     <tr>
                         <td class="rule-cat">Gates</td>
-                        <td class="rule-ids">PL080-083</td>
+                        <td class="rule-ids">PL080-084</td>
                         <td class="rule-desc">Conditional logic without enforcement, missing fallbacks, no evidence gates</td>
                     </tr>
                     <tr>
